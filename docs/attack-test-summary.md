@@ -11,6 +11,7 @@ The tests run against the same trust code that production uses. They ran on a lo
 
 - The checks work when the agent trust gate is on and set to enforce.
 - In production the agent trust gate runs in **monitor mode** since 2026-12-15. It evaluates agent payments and records the decision. It does not block any payment yet. These results show what the code does in enforce mode. They do not show that live payments are blocked today.
+- On 2026-12-15 the gate evaluated one real payment (0.01 XRP, mainnet) and recorded the decision. That payment carried no authority presentation, so the gate had no payee binding to check, and it blocked nothing. No recorded decision on a payment with a presentation has been reviewed yet.
 - The test code is not public yet.
 - 24 of the 67 classes in our attack plan have a live test. The other 43 do not yet.
 
